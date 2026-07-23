@@ -1,8 +1,13 @@
 # webhook-verify-go
 
+[![Go Reference](https://pkg.go.dev/badge/github.com/JacobStephens2/webhook-verify-go.svg)](https://pkg.go.dev/github.com/JacobStephens2/webhook-verify-go)
+[![Go Report Card](https://goreportcard.com/badge/github.com/JacobStephens2/webhook-verify-go)](https://goreportcard.com/report/github.com/JacobStephens2/webhook-verify-go)
+[![CI](https://github.com/JacobStephens2/webhook-verify-go/actions/workflows/ci.yml/badge.svg)](https://github.com/JacobStephens2/webhook-verify-go/actions/workflows/ci.yml)
+[![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](./LICENSE)
+
 Tiny, dependency-free Go verifiers for HMAC-signed webhooks - the Go twin of
-[webhook-verify](https://github.com/JacobStephens2/webhook-verify)
-(TypeScript). Every provider's scheme is the same primitive - a shared
+[@stephenspage/webhook-verify](https://www.npmjs.com/package/@stephenspage/webhook-verify)
+([source](https://github.com/JacobStephens2/webhook-verify), TypeScript). Every provider's scheme is the same primitive - a shared
 secret, an HMAC over bytes both sides can reconstruct, a constant-time
 compare - in one of three dialects:
 
